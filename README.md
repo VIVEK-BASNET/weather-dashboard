@@ -2,6 +2,16 @@
 
 A weather dashboard built with HTML, CSS, and JavaScript. It displays current weather information and a 7-day weather forecast using the Open-Meteo API.
 
+## 🌐 Live Demo
+
+Try the Weather Dashboard here:
+
+https://vivek-basnet.github.io/weather-dashboard/
+
+## 📂 Source Code
+
+https://github.com/VIVEK-BASNET/weather-dashboard
+
 ## 🚀 Features
 
 - Current weather information
