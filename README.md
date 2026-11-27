@@ -1,49 +1,43 @@
-# Weather Dashboard 🌤️
+# 🌤️ Weather Dashboard
 
-A web-based Weather Dashboard built using HTML, CSS, and JavaScript.
+A weather dashboard built with HTML, CSS, and JavaScript. It displays current weather information and a 7-day weather forecast using the Open-Meteo API.
 
-## 📌 About the Project
+## 🚀 Features
 
-Weather Dashboard is a frontend web development project designed to display weather information through a simple and user-friendly interface.
+- Current weather information
+- 7-day weather forecast
+- Weather data from Open-Meteo API
+- Clean and user-friendly interface
 
-## 🚀 Technologies Used
+## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
+- Open-Meteo API
 
 ## 📂 Project Structure
 
 ```text
 weather-dashboard/
-│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
 ```
 
-## ✨ Features
-
-- Weather dashboard interface
-- Responsive styling
-- JavaScript-based functionality
-
 ## 💻 How to Run
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/VIVEK-BASNET/weather-dashboard.git
-   ```
+1. Clone this repository.
 2. Open the project folder.
-3. Open `index.html` in your browser.
+3. Open `index.html` in your web browser.
 
-## 👨‍💻 Developer
+## 👨‍💻 Author
 
 **Vivek Basnet**
 
-GitHub: https://github.com/VIVEK-BASNET
+GitHub: [VIVEK-BASNET](https://github.com/VIVEK-BASNET)
 
----
+## 📌 Repository
 
-If you have suggestions or feedback, feel free to connect!<img width="1706" height="1065" alt="image" src="https://github.com/user-attachments/assets/33ca5a77-0ede-4661-9dab-df31c4a0bf0c" />
+[Weather Dashboard](https://github.com/VIVEK-BASNET/weather-dashboard)
