@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Weather Dashboard</h1>
+    <p class="subtitle">Search a city to see the weather now and the next 7 days.</p>
+
+    <div class="search-box">
+      <label for="city-input">City</label>
+      <div class="controls">
+        <input type="text" id="city-input" name="city" placeholder="Chandigarh" />
+        <button id="search-btn" type="button">Search</button>
+      </div>
+    </div>
+
+    <div class="recent-section">
+      <span>Recent searches:</span>
+      <div id="recent-searches" class="recent-list"></div>
+    </div>
+
+    <div id="loading" aria-live="polite"></div>
+    <div id="error" role="alert"></div>
+    <section id="result"></section>
+
+    <footer class="footer">
+      Weather data by
+      <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
